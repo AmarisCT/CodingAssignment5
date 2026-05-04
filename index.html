@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Strawberry Pancakes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="container">
+    <div class="row header">
+        <h1><span class="title">🍓 Strawberry Pancakes</span></h1>
+    </div>
+    <div class="row">
+        <div class="col links">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#">🏠 Home</a></li>
+                <li><a href="#">📖 Recipes</a></li>
+                <li><a href="#">📩 Contact</a></li>
+            </ul>
+        </div>
+        <div class="col main">
+            <img src="https://images.unsplash.com/photo-1587735243615-c03f25aaff15" alt="pancakes">
+            <p class="description">Soft, fluffy pancakes topped with fresh strawberries and syrup.</p>
+        </div>
+        <div class="col rating">
+            <h3>⭐ Rating</h3>
+            <p class="stars">★★★★☆</p>
+            <h4>🔄 Conversion Tool</h4>
+            <input type="number" id="cups" placeholder="Enter cups">
+            <button onclick="convert()">Convert</button>
+            <p id="result"></p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col ingredients">
+            <h3>Ingredients</h3>
+            <ul>
+                <li><span class="highlight">1 cup</span> flour</li>
+                <li>1 cup milk</li>
+                <li>2 eggs</li>
+                <li>Fresh strawberries</li>
+            </ul>
+        </div>
+        <div class="col equipment">
+            <h3>Equipment</h3>
+            <ul>
+                <li>Pan</li>
+                <li>Spatula</li>
+                <li>Mixing bowl</li>
+            </ul>
+        </div>
+        <div class="col directions">
+            <h3>Directions</h3>
+            <ol>
+                <li>Mix all ingredients</li>
+                <li>Heat pan on medium</li>
+                <li>Pour batter</li>
+                <li>Flip when golden</li>
+                <li>Top with strawberries</li>
+            </ol>
+        </div>
+    </div>
+    <div class="row footer">
+        <p>© 2026 Made by Jo 💻✨</p>
+    </div>
+</div>
+<script>
+function convert() {
+    let cups = document.getElementById("cups").value;
+    let result = cups * 240;
+    document.getElementById("result").innerText = cups + " cups = " + result + " ml";
+}
+</script>
+</body>
+</html>
